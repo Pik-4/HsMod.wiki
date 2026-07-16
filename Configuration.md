@@ -92,6 +92,7 @@ The tables below cover the notable settings per section. The in-game menu always
 |---|---|
 | Quick Battle | Skip parts of Battlegrounds and Mercenary AI combat animations. |
 | Show Full Name | Show the opponent's full Battle.net name and allow adding them. |
+| Block Streamer Mode | Force streamer mode off and block its Ctrl+Shift+S toggle, which replaces player names with hero names (and hides MMR in the Battlegrounds overlay). |
 | Show Ladder Rank | Show the opponent's ladder rank before Legend. |
 | Card Tracker | Predict the opponent's cards and hint choices. May misidentify. |
 | Card Reveal | Show known cards face-up. May trigger an auto-reconnect. |
