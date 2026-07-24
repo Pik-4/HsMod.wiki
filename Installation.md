@@ -46,6 +46,7 @@ Hearthstone ships a **stripped** version of the .NET core libraries (mscorlib an
 3. In `run_bepinex.sh`, set:
    - `dll_search_path_override="BepInEx/unstripped_corlib"`
    - `executable_name="Hearthstone.app"`
+   - replace `export ARCHPREFERENCE="arm64,x86_64"` with `export ARCHPREFERENCE="x86_64"`
 4. Make the launcher executable: `chmod u+x run_bepinex.sh`.
 5. Get a login token (see [client.config](Troubleshooting#clientconfig)): from a Battle.net login URL, copy the part after `http://localhost:0/?ST=` and before `&accountId=`.
 6. Optionally create a `client.config` so the token persists between launches.
